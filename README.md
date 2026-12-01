@@ -1,63 +1,48 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=160&section=header&text=Hi%20there%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&fontAlignY=35" width="100%"/>
 
-<!--
-**MinhNghia100402/MinhNghia100402** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+### I'm **Vũ Minh Nghĩa** — people often call me **Nghia Lee** 😚
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/MinhNghia100402">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=520&lines=Working+in+the+IT+industry+%F0%9F%92%BB;Passionate+about+AI%2C+NLP+%26+LLMs+%F0%9F%A4%96;Building+AI+Agents+%26+LLM+Apps+%F0%9F%9A%80;Python+lover+%F0%9F%90%8D" alt="Typing SVG"/>
+</a>
 
-### Hi there 👋 
+![Profile views](https://komarev.com/ghpvc/?username=MinhNghia100402&color=0e75b6&style=flat-square&label=Profile+views)
 
-
-<div style="margin: auto;">
-  <h2> <img src="http://petxinh.weebly.com/uploads/1/3/1/7/131737961/09ba6dbf97bdb9c01eac30f08896b959.gif" width="50" height="50"</img> My name is <b>Vũ Minh Nghĩa</b>  <!--<img src="https://gifdb.com/images/high/nerd-ginger-cat-typing-8308pf65yrgevcln.gif" width="50" height="50"</img> -->
-    <br>
-    <h2>People often call me by the nickname Nghia Lee :kissing_heart: </h2>
-  </h2>
 </div>
 
-![](https://komarev.com/ghpvc/?username=MinhNghia100402&color=green)
+## 🧑‍💻 About me
 
-<p>- 🌱 I’m currently learning AI in HIT CLUB  
-  <a href="https://www.facebook.com/HITClub.HaUI">
-    <img src="https://avatars.githubusercontent.com/u/54365408?s=200&v=4" width="30" height="30" style="border-radius: 50%;">
-  </img></a>
-</p>
-<p>- 🔭 I’m currently working on HIT - HaUI  
-  <a href="https://www.facebook.com/HITClub.HaUI">
-    <img src="https://avatars.githubusercontent.com/u/54365408?s=200&v=4" width="30" height="30" style="border-radius: 50%;">
-  </img></a>
-</p>
+- 💻 Currently working in the IT industry
+- 🤖 Interested in **AI, NLP and Large Language Models**
+- ⚙️ Enjoy turning models into reliable services with **MLOps**
+- 💬 Ask me about **Python**
+- ⚡ Always learning something new
 
-<!-- <p>- 🔭 I’m currently working on NTQ Solution  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Logo_NTQ_Solution_JSC.png" width="40" height="40"> </img></p> -->
-<p>- 📫 You can contact me at: 0335399081 || nghialeefcb@gmail.com || <a href="https://www.facebook.com/nghia.lee.100402/">My facebook</a></p>
+## 🛠️ Tech stack
 
-<p>
-Here are some ideas that I'm working on:
+**AI / ML**
 
-
-
-- 🤔 I’m looking for help with AI, NLP, LLMS!
-- 💬 Ask me about Python Language!
-- 😄 Currently I'm learning about : AWS!
-<!-- - ⚡ Fun fact: ... -->
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,anaconda" alt="AI / ML"/>
 </p>
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=MinhNghia100402&show_icons=true&theme=algolia)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MinhNghia100402&theme=algolia)
-<!-- ![Gist Card](https://github-readme-stats.vercel.app/api/gist?id=bbfce31e0217a3689c8d961a356cb10d)](https://github.com/MinhNghia100402/Graduation-Thesis-HaUI-2024) -->
+<p align="left">
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000" alt="Hugging Face"/>
+</p>
 
+**MLOps / Deployment**
 
-<h3 align="left">:hammer_and_wrench: Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>  <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </a> <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg" alt="tensorflow" width="40" height="40"/> </a>  <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/reactjs/reactjs-icon.svg" alt="tensorflow" width="40" height="40"/> </a>  <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/linux/linux-icon.svg" alt="tensorflow" width="40" height="40"/> </a>   <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/ubuntu/ubuntu-icon.svg" alt="tensorflow" width="40" height="40"/> </a>  <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/docker/docker-tile.svg" alt="tensorflow" width="40" height="40"/> </a>  <a href="https://www.tensorflow.org" target="_blank"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Anaconda-Dark.svg" alt="tensorflow" width="40" height="40"/> </a></p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=fastapi,docker,kubernetes,githubactions,git,linux,bash" alt="MLOps"/>
+</p>
 
+## 📫 Connect with me
 
+<p align="left">
+  <a href="mailto:nghialeefcb@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="https://www.facebook.com/nghia.lee.100402/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+</p>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:4F46E5&height=100&section=footer" width="100%"/>
